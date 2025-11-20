@@ -6,7 +6,7 @@
 }
 
 body {
-  background-color: #f5f6fa;
+  background-color: #0c34e707;
 }
 
 li {
@@ -74,8 +74,8 @@ section {
 
 .product-button {
   display: block;
-  background-color: #44bd32;
-  color: #fff;
+  background-color: #0080b3;
+  color: #25b9f3;
   text-align: center;
   padding: 8px 0;
   border-radius: 8px;
@@ -87,7 +87,7 @@ section {
 }
 
 .product-button:hover {
-  background-color: #4cd137;
+  background-color: #373ad1;
 }
 
 @media screen and (max-width: 1023px) {

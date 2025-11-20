@@ -1,10 +1,11 @@
 @use 'config/reset';
-@use 'config/variaveis.scss';
+@use 'config/variaveis';
+
 
 @mixin botaoVerde($corPrincipal: variaveis.$corSecundaria, $corHover: #4cd137) {
   display: block;
   background-color: $corPrincipal;
-  color: #fff;
+  color: #25b9f3;
   text-align: center;
   padding: 8px 0;
   border-radius: 8px;
@@ -90,7 +91,7 @@ section {
 }
 
 .product-button:hover {
-    background-color: #4cd137;
+    background-color: #373ad1;
 }
 
 @media screen and (max-width: 1023px) {
